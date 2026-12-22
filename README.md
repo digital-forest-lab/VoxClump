@@ -9,3 +9,5 @@ The data and computer codes contained in this repository are under exclusive cop
 PI contact: martin.beland@scg.ulaval.ca
 
 The software codes are provided "as is", without warranty of any kind, express or implied. In no event shall their author be liable for any claim, damages or other liability.
+
+NOTE: an error was found in this code with significant effect on results. I will upload a corrected version soon. Dec 22 2026
